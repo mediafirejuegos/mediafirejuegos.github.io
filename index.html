@@ -123,7 +123,7 @@
     $("addGame").onclick=()=>openGameForm();
     $("saveGame").onclick=saveGame;
     document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>hide(b.dataset.close));
-    if (!window.supabase || SUPABASE_URL.includes("PEGA_AQUI") || SUPABASE_PUBLISHABLE_KEY.includes("PEGA_AQUI")) {
+    if (!window.supabase || SUPABASE_URL.includes("https://ejylhpwnilrdqiuupeer.supabase.co") || SUPABASE_PUBLISHABLE_KEY.includes("sb_publishable_FKUVhUM7oHegUCTpZPodnQ_fiDcKl_9")) {
       message("status","Falta configurar la URL y la Publishable key de Supabase en este archivo.");
       return;
     }
